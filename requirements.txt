@@ -1,0 +1,14 @@
+torch==2.0.1
+diffusers==0.25.1
+transformers==4.35.2
+huggingface_hub==0.25.2
+peft==0.7.1
+accelerate==1.7.0
+safetensors==0.5.3
+numpy==1.26.4
+pillow==10.4.0
+opencv-python==4.6.0.66
+scipy==1.11.1
+pandas==2.3.0
+matplotlib==3.10.3
+mean_average_precision

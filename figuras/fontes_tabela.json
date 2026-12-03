@@ -1,0 +1,33 @@
+{
+ "fontes": {
+  "cyclegan": {
+   "survival": "/home/andre/workspace_uda/piloto_controlnet/out/cyclegan_conferencia/results.json",
+   "novel": "out/deteccoes_novas/resultados.json",
+   "cmmd": "cmmd/resultados_piloto.json (oficial_L2, media de 3 amostras do alvo)",
+   "n_matched_source": 681,
+   "N_survived": 326
+  },
+  "sd_0.5": {
+   "survival": "/home/andre/workspace_uda/piloto_controlnet/out/sd_aval_s0.5/results.json",
+   "novel": "out/deteccoes_novas/resultados.json",
+   "cmmd": "cmmd/resultados_piloto.json (oficial_L2, media de 3 amostras do alvo)",
+   "n_matched_source": 681,
+   "N_survived": 330
+  },
+  "sd_0.75": {
+   "survival": "/home/andre/workspace_uda/piloto_controlnet/out/sd_aval_s0.75/results.json",
+   "novel": "out/deteccoes_novas/resultados.json",
+   "cmmd": "cmmd/resultados_piloto.json (oficial_L2, media de 3 amostras do alvo)",
+   "n_matched_source": 681,
+   "N_survived": 443
+  },
+  "sd_1.0": {
+   "survival": "/home/andre/workspace_uda/piloto_controlnet/out/sd_aval_s1.0/results.json",
+   "novel": "out/deteccoes_novas/resultados.json",
+   "cmmd": "cmmd/resultados_piloto.json (oficial_L2, media de 3 amostras do alvo)",
+   "n_matched_source": 681,
+   "N_survived": 488
+  }
+ },
+ "cmmd_max_spread_entre_alvos": 0.08835825132846864
+}

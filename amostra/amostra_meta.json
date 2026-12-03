@@ -1,0 +1,10 @@
+{
+ "seed": 2026,
+ "metodo": "random.Random(seed).shuffle(sorted(universo))",
+ "universo_n": 7164,
+ "universo_fonte": "/home/andre/exp_sobrevivencia/out/dolphins2nuscenes/per_gt.csv",
+ "per_gt_sha256": "bf9dbb980b3b97cb0c966ad80d3285f524d00a944bd0d998aeb3765b6730e27e",
+ "n_calibracao": 20,
+ "n_avaliacao": 250,
+ "colecao": "dolphins3_vehicle"
+}

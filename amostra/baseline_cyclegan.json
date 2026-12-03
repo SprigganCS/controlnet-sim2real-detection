@@ -1,0 +1,223 @@
+{
+ "fonte": "/home/andre/exp_sobrevivencia/out/dolphins2nuscenes/per_gt.csv",
+ "universo_inteiro (checagem do filtro; deve bater com results.json)": {
+  "N_gt": 30522,
+  "N_matched_source": 19835,
+  "N_survived": 9126,
+  "N_resurrected": 259,
+  "survival": 0.46009579026972525,
+  "survival_ci95_wilson": [
+   0.4531679710771107,
+   0.4670390635916878
+  ],
+  "resurrection": 0.02423505193225414,
+  "n_imagens": 7164,
+  "por_faixa": {
+   "small": {
+    "N_gt": 5084,
+    "N_matched_source": 2238,
+    "N_survived": 926,
+    "N_resurrected": 111,
+    "survival": 0.4137622877569258,
+    "survival_ci95_wilson": [
+     0.39352193617839626,
+     0.434298191702182
+    ],
+    "resurrection": 0.03900210822206606
+   },
+   "medium": {
+    "N_gt": 14515,
+    "N_matched_source": 7780,
+    "N_survived": 2058,
+    "N_resurrected": 110,
+    "survival": 0.26452442159383033,
+    "survival_ci95_wilson": [
+     0.25484107579104265,
+     0.27444019838082634
+    ],
+    "resurrection": 0.016332590942835932
+   },
+   "large": {
+    "N_gt": 10923,
+    "N_matched_source": 9817,
+    "N_survived": 6142,
+    "N_resurrected": 38,
+    "survival": 0.6256493837221146,
+    "survival_ci95_wilson": [
+     0.6160284642162572,
+     0.6351720031652754
+    ],
+    "resurrection": 0.034358047016274866
+   }
+  },
+  "survival_ci95_bootstrap_imagem": [
+   0.45187822271251327,
+   0.46817174692267444
+  ]
+ },
+ "avaliacao_250": {
+  "N_gt": 1080,
+  "N_matched_source": 681,
+  "N_survived": 326,
+  "N_resurrected": 10,
+  "survival": 0.4787077826725404,
+  "survival_ci95_wilson": [
+   0.4414127951647641,
+   0.5162416463878516
+  ],
+  "resurrection": 0.02506265664160401,
+  "n_imagens": 250,
+  "por_faixa": {
+   "small": {
+    "N_gt": 204,
+    "N_matched_source": 86,
+    "N_survived": 39,
+    "N_resurrected": 5,
+    "survival": 0.45348837209302323,
+    "survival_ci95_wilson": [
+     0.3525142050420289,
+     0.5584401857969586
+    ],
+    "resurrection": 0.0423728813559322
+   },
+   "medium": {
+    "N_gt": 486,
+    "N_matched_source": 250,
+    "N_survived": 70,
+    "N_resurrected": 4,
+    "survival": 0.28,
+    "survival_ci95_wilson": [
+     0.22799348323513563,
+     0.33866540955469876
+    ],
+    "resurrection": 0.01694915254237288
+   },
+   "large": {
+    "N_gt": 390,
+    "N_matched_source": 345,
+    "N_survived": 217,
+    "N_resurrected": 1,
+    "survival": 0.6289855072463768,
+    "survival_ci95_wilson": [
+     0.5768510323365448,
+     0.678279089758985
+    ],
+    "resurrection": 0.022222222222222223
+   }
+  },
+  "survival_ci95_bootstrap_imagem": [
+   0.43246551385582094,
+   0.5259109049025015
+  ]
+ },
+ "avaliacao_100_planoB": {
+  "N_gt": 434,
+  "N_matched_source": 287,
+  "N_survived": 127,
+  "N_resurrected": 5,
+  "survival": 0.4425087108013937,
+  "survival_ci95_wilson": [
+   0.3861799093383841,
+   0.5003562670545392
+  ],
+  "resurrection": 0.034013605442176874,
+  "n_imagens": 100,
+  "por_faixa": {
+   "small": {
+    "N_gt": 82,
+    "N_matched_source": 34,
+    "N_survived": 13,
+    "N_resurrected": 3,
+    "survival": 0.38235294117647056,
+    "survival_ci95_wilson": [
+     0.23899964851608782,
+     0.5495928000061734
+    ],
+    "resurrection": 0.0625
+   },
+   "medium": {
+    "N_gt": 195,
+    "N_matched_source": 108,
+    "N_survived": 22,
+    "N_resurrected": 2,
+    "survival": 0.2037037037037037,
+    "survival_ci95_wilson": [
+     0.13854706947558232,
+     0.28921505123799823
+    ],
+    "resurrection": 0.022988505747126436
+   },
+   "large": {
+    "N_gt": 157,
+    "N_matched_source": 145,
+    "N_survived": 92,
+    "N_resurrected": 0,
+    "survival": 0.6344827586206897,
+    "survival_ci95_wilson": [
+     0.5535665825588361,
+     0.7084569377473149
+    ],
+    "resurrection": 0.0
+   }
+  },
+  "survival_ci95_bootstrap_imagem": [
+   0.3720136518771331,
+   0.5166722972972974
+  ]
+ },
+ "calibracao_20": {
+  "N_gt": 79,
+  "N_matched_source": 49,
+  "N_survived": 27,
+  "N_resurrected": 0,
+  "survival": 0.5510204081632653,
+  "survival_ci95_wilson": [
+   0.41314866799678107,
+   0.6814737507036366
+  ],
+  "resurrection": 0.0,
+  "n_imagens": 20,
+  "por_faixa": {
+   "small": {
+    "N_gt": 13,
+    "N_matched_source": 3,
+    "N_survived": 2,
+    "N_resurrected": 0,
+    "survival": 0.6666666666666666,
+    "survival_ci95_wilson": [
+     0.2076549551264879,
+     0.9385096847238394
+    ],
+    "resurrection": 0.0
+   },
+   "medium": {
+    "N_gt": 37,
+    "N_matched_source": 21,
+    "N_survived": 7,
+    "N_resurrected": 0,
+    "survival": 0.3333333333333333,
+    "survival_ci95_wilson": [
+     0.17194536432683688,
+     0.5462692434278971
+    ],
+    "resurrection": 0.0
+   },
+   "large": {
+    "N_gt": 29,
+    "N_matched_source": 25,
+    "N_survived": 18,
+    "N_resurrected": 0,
+    "survival": 0.72,
+    "survival_ci95_wilson": [
+     0.5242302810344169,
+     0.8571632616261843
+    ],
+    "resurrection": 0.0
+   }
+  },
+  "survival_ci95_bootstrap_imagem": [
+   0.3962165880503145,
+   0.7170390599139355
+  ]
+ }
+}

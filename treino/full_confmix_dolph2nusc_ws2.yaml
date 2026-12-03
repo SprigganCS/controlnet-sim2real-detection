@@ -1,0 +1,9 @@
+train:
+  - /home/andre/workspace_uda/datasets_ro_ws2/dolphins3_vehicle/images/train
+val:
+  - /home/andre/workspace_uda/datasets_ro_ws2/nuscenes_car_only/images/val
+uda:
+  - /home/andre/workspace_uda/datasets_ro_ws2/nuscenes_car_only/images/train
+
+nc: 1
+names: ["car"]

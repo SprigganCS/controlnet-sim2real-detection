@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+traducoes/
+out/
+runs/
+*.pt
+*.png
+*.jpg
+*.cache

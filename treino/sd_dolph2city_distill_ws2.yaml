@@ -1,0 +1,28 @@
+train:
+  - /home/andre/workspace_uda/datasets_ro_ws2/dolphins3_vehicle/images/train
+train_translated:
+  - /home/andre/workspace_uda/traducoes/dolphins_full_s1.0/images/train
+val:
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/val/all_val
+uda:
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/aachen
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/bochum
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/bremen
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/cologne
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/darmstadt
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/dusseldorf
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/erfurt
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/hamburg
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/hanover
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/jena
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/krefeld
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/monchengladbach
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/strasbourg
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/stuttgart
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/tubingen
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/ulm
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/weimar
+  - /home/andre/workspace_uda/datasets_ro_ws2/cityscapes/images/train/zurich
+
+nc: 1
+names: ["car"]

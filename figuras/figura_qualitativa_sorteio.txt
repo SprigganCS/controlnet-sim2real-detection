@@ -1,0 +1,7 @@
+seed 2026; elegiveis (>=2 GTs verificados no source): 191; sorteadas: 000872 003461 005118
+000872 cyclegan verificados 4, sobreviveram 3, morreram 1, novas 1
+000872 sd_1.0   verificados 4, sobreviveram 2, morreram 2, novas 0
+003461 cyclegan verificados 2, sobreviveram 1, morreram 1, novas 0
+003461 sd_1.0   verificados 2, sobreviveram 2, morreram 0, novas 0
+005118 cyclegan verificados 3, sobreviveram 0, morreram 3, novas 0
+005118 sd_1.0   verificados 3, sobreviveram 2, morreram 1, novas 2
